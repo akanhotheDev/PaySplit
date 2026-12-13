@@ -1,4 +1,4 @@
-const API_BASE_URL = '/api'
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '/api'
 const TOKEN_KEY = 'paysplit-token'
 const USER_ID_KEY = 'paysplit-user-id'
 const USER_EMAIL_KEY = 'paysplit-user-email'
